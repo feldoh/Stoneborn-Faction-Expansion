@@ -4,7 +4,9 @@
 	<author>DetVisor, Feldoh</author>
 	<supportedVersions>
 		<li>1.6</li>
-	</supportedVersions>
+	
+        <li>1.7</li>
+    </supportedVersions>
 	<loadAfter>
 		<li>brrainz.harmony</li>
 		<li>Ludeon.RimWorld</li>
@@ -38,3 +40,5 @@
 	<packageId>det.stonebornfaction</packageId>
 	<description>Long live the dwarven clan! This addon to the Stoneborn xenotype introduces a large set of new dwarven weapons and armors, along with an upgrade to the basic faction, with new pawnkinds, new traders and new research!</description>
 </ModMetaData>
+
+
